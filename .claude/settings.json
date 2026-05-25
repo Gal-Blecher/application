@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls /Users/galblecher/Downloads/ | grep basketball && ls /Users/galblecher/Desktop/repos/basketball_simulator_demo/)",
+      "Read(//Users/galblecher/Downloads/**)",
+      "Read(//Users/galblecher/Desktop/repos/basketball_simulator_demo/**)",
+      "Read(//private/tmp/**)",
+      "Bash(unzip -l \"/Users/galblecher/Downloads/basketball_simulator \\(1\\).zip\")",
+      "Bash(pip3 --version)",
+      "Bash(unzip -l \"/Users/galblecher/Downloads/basketball_simulator.zip\")",
+      "Bash(mkdir -p bball_frontend)",
+      "Bash(unzip -o \"/Users/galblecher/Downloads/basketball_simulator \\(1\\).zip\" -d /tmp/bball_frontend/)",
+      "Read(//tmp/bball_frontend/_handoff/**)",
+      "Bash(grep -v \"^$\")",
+      "Bash(mkdir -p bball_backend)",
+      "Bash(unzip -o \"/Users/galblecher/Downloads/basketball_simulator.zip\" -d /tmp/bball_backend/)"
+    ]
+  }
+}
